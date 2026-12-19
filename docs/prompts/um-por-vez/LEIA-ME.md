@@ -16,8 +16,8 @@ Os problemas de **banco** não estão aqui: foram corrigidos direto no banco em
 | 05 | Cara de app genérico e confiança inventada | — | ✅ 25/10 (29847b5) |
 | 06 | Candidatas sem foto de exemplo | — | ✅ 27/10 (b15e73a) |
 | 07 | Catálogo não abre a planta; busca quebra | — | ✅ 27/10 (41531a9) — falta ver no navegador, pedido no 08 |
-| 08 | Carregamento infinito | — | ⏳ |
-| 09 | Privacidade, termos, toxicidade, crédito do Pl@ntNet | — | ⏳ |
+| 08 | Carregamento infinito | — | ✅ 31/10 (780a5ed) |
+| 09 | Privacidade, termos, toxicidade, crédito do Pl@ntNet | — | ✅ 19/12 (15d1166 + `09b`, b9f6d61) |
 | 10 | App não instala no iPhone (sem notificação) | 05 | ⏳ |
 | 11 | Origem permitida larga demais | — | ⏳ |
 | 12 | Lembrete da planta identificada | 03 | ⏳ |

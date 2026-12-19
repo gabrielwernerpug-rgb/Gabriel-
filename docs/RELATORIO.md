@@ -1,15 +1,37 @@
 # Relatório — Smart Garden IA
 
-**Atualizado em 27/10/2026** · Projeto Lovable `ae9ae530-…` · Último commit `12ea626`
+**Atualizado em 19/12/2026** · Projeto Lovable `ae9ae530-…` · Último commit `b9f6d61`
 
 ---
 
 ## Em uma frase
 
-**O banco está corrigido e 7 dos 16 problemas de tela já foram resolvidos**
+**O banco está corrigido e 9 dos 16 problemas de tela já foram resolvidos**
 (entrar e sair, Minha conta, tela honesta, resultado sem cartões vazios, a cara
-do app, fotos de exemplo nas sugestões e catálogo clicável). Os créditos do Lovable acabaram de novo no meio do caminho. Faltam 9
-mensagens pequenas, já escritas, para o app ficar pronto para publicar.
+do app, fotos de exemplo nas sugestões, catálogo clicável, tempo limite e
+textos legais com aviso de planta tóxica). **O banco está pausado de novo desde
+31/10**: enquanto ninguém tocar em **Wake up**, o login com Google e o catálogo
+não funcionam. Faltam 7 mensagens pequenas, já escritas.
+
+---
+
+## ✅ 31/10 a 19/12: tempo limite e textos legais
+
+| # | Problema | Como ficou | Verificação do agente |
+|---|---|---|---|
+| 08 | Carregamento **infinito** | Toda chamada à IA desiste em 60 s, com mensagem clara. Aos 15 s aparece um aviso de demora, e a tela de análise ganhou o botão **Cancelar** | 26 testes |
+| 09 | Faltavam **privacidade, termos e avisos** | Páginas `/privacidade` e `/termos` em português simples. Rodapé com o crédito do **Pl@ntNet** e os links em todas as telas, inclusive no login. As 8 plantas do catálogo dizem se são tóxicas (fonte: ASPCA); a IA também passa a dizer. Planta tóxica mostra uma **caixa vermelha** no resultado. A palmeira não manda mais queimar folhas, e todo defensivo sistêmico diz "consulte um agrônomo; pode exigir receituário" | 30 testes; build limpo; conferiu que a foto sai do celular redesenhada (sem GPS), como a privacidade diz |
+
+O 09 saiu em duas partes: a primeira (`15d1166`, 31/10) parou no meio por falta
+de crédito; a segunda (`b9f6d61`, 19/12) terminou o que faltava.
+
+**Mudança nos dados de toxicidade:** girassol, rosa e samambaia passaram a
+"não tóxica" e a lavanda a "tóxica para cães e gatos", como na lista da ASPCA.
+A costela-de-adão continua tóxica.
+
+**O e-mail de contato** da página de privacidade só aparece depois que você o
+cadastra no Lovable em **Cloud → Secrets → Add secret**, com o nome
+`CONTACT_EMAIL`. Não precisa mandar no chat.
 
 ---
 
